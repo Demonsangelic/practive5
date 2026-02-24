@@ -59,4 +59,18 @@ public class MusicOrganizer
             files.remove(index);
         }
     }
+   
+    public void checkIndex(int index){ 
+        if(!(index >= 0 && index < files.size())) {
+            System.out.println(" Invalid Index. Please use a value in the range 0-"+(files.size()-1));
+        }
+    }
+    
+    public boolean validIndex(int index) {
+        if (!(index >= 0 && index < files.size())) {
+            return false;
+        } else { 
+            return true;
+        }
+    }
 }
