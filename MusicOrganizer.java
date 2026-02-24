@@ -43,7 +43,7 @@ public class MusicOrganizer
      */
     public void listFile(int index)
     {
-        if(index >= 0 && index < files.size()) {
+        if(validIndex(index)) {
             String filename = files.get(index);
             System.out.println(filename);
         }
@@ -71,6 +71,14 @@ public class MusicOrganizer
             return false;
         } else { 
             return true;
+        }
+    } 
+    
+    public void listAllFiles() {
+        int position = 0;
+        for (String filename : files){
+            System.out.println(position + ": " + filename);
+            position++;
         }
     }
 }
